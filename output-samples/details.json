@@ -1,0 +1,342 @@
+{
+  "property": {
+    "name": "Crowne Plaza Paris - Republique by IHG",
+    "description": "Overlooking a major square and a minute's walk from République metro station, this modern hotel in a classic building with wrought ironwork is 1.5 km from the Centre Pompidou and 2.4 km from the Louvre museum.",
+    "address": "10 Pl. de la République, 75011 Paris, France",
+    "gps_coordinates": {
+      "lat": 48.867436999999995,
+      "lng": 2.365367
+    },
+    "hotel_class": 4,
+    "eco_certified": false,
+    "check_in_time": "3:00 PM",
+    "check_out_time": "12:00 PM",
+    "overall_rating": 4.1,
+    "reviews_count": 3031,
+    "rate_per_night": {
+      "lowest": 217.30208,
+      "extracted": 217.0,
+      "currency": "EUR"
+    },
+    "total_rate": {
+      "lowest": 651.90625,
+      "extracted": 652.0,
+      "currency": "EUR"
+    },
+    "prices": [
+      {
+        "source": "Hotels.com",
+        "price": 318.7604,
+        "currency": "EUR",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi6t9KqjbOYAxUMloMHHTncKjsYACICCAEQCBoCZWY&co=1&ase=2&gclid=EAIaIQobChMIurfSqo2zmAMVDJaDBx053Co7EAoYASABEgKA7_D_BwE&category=acrcp_v1_48&sig=AOD64_1en9IQcZYJ6zfmgjb1PFVscZePvA&adurl",
+        "cancellation_policy": null
+      },
+      {
+        "source": "TUI.com",
+        "price": 269.66666,
+        "currency": "EUR",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi6t9KqjbOYAxUMloMHHTncKjsYACICCAEQARoCZWY&co=1&ase=2&gclid=EAIaIQobChMIurfSqo2zmAMVDJaDBx053Co7EAoYAiABEgKxTfD_BwE&category=acrcp_v1_48&sig=AOD64_03RkqwFhwUjYNgMpPxLEbKModHBQ&adurl",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Crowne Plaza Paris - Republique by IHG",
+        "price": 262.7604,
+        "currency": "EUR",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi6t9KqjbOYAxUMloMHHTncKjsYACICCAEQFxoCZWY&co=1&ase=2&gclid=EAIaIQobChMIurfSqo2zmAMVDJaDBx053Co7EAoYAyABEgK1vPD_BwE&category=acrcp_v1_48&sig=AOD64_0QSJ5jrYMtQen4U_J9RVSCUKdvUg&adurl",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Booking.com",
+        "price": 318.7604,
+        "currency": "EUR",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi6t9KqjbOYAxUMloMHHTncKjsYACICCAEQAxoCZWY&co=1&ase=2&gclid=EAIaIQobChMIurfSqo2zmAMVDJaDBx053Co7EAoYBCABEgKQzfD_BwE&category=acrcp_v1_48&sig=AOD64_3gpj7x0XANgsUIWw7mXxMMWHzzUA&adurl",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Super.com",
+        "price": 217.30208,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyg2ZNqTTRiu4MS80MuN5qyleU3lqQshBmaro5BTMU7C0KBy5L-HH65gkVgW23Qm8XNDAZCyASOi8a1cEU0sukpt28ys1Rvfz9Q5sZG57IcBZt1tT5lG8Pg2Z05yF9CLMysG2rfi48ai8G89VDhpxle6PTtHB2cE1I4Dk18eMsA7F6hu1BNcNRvUAQ&pcurl=https://www.super.com/travel/transition/?data%3Dprice%3D546.36%2526total_price%3D600.99%2526retail_price%3D884.27%2526retail_total_price%3D972.69%2526surcharge%3D50.93%2526request_id%3D10255043377780332544%2526ps%3D30762203%2526pb%3D0-slAkZlDjP06IhVxwa_7Cm6ZCkblpLrQ2St7w_bzUjRwBmYzIIU7RxgH4qhIuTKfFrM7S_9Y_NgfrTQCQeDnf5nAHSb7viSTIwgV6be-WT3SalaeDGqNWw1wC6GtgWodmvq2TZdT-verGIA_vDtaK5r6MyfD9rJTX3RvF4aEIY%25253D%2526gha_pull_request%3DTrue%2526alwd_rand%3Dfalse%2526gt%3D1796126394%2526sg%3DK8-Hi%2526sid%3DGHA_MD6%2526cmab_id%3D33%2526ib%3Dfalse%2526all_inclusive%3Dfalse%26utm_source%3Dgha%26utm_content%3Dlocaluniversal%26currency%3DEUR%26user_country%3DGR%26verification%3Dfalse%26rate_rule_ids%3D%26date_type%3Ddefault%26rate_rule_id%3Dsignedout_desktop%26display_currency%3DEUR%26display_all_inclusive_price%3D651.91%26checkin_at%3D2026-12-31%26checkout_at%3D2027-01-03%26provider_hotel_id%3D10004026476%26provider%3Dhtl%26num_adults%3D2%26children%3D%5B%5D%26hotel_campaign%3D%26utm_campaign%3D%26user_locale%3Den-GR%26user_list_id%3D%26utm_medium%3Dorganic%26utm_id%3Dgha_organic&s=ALZo0YIruCDIII9UOH1v8X4WFWWm&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Catchit.com",
+        "price": 269.4271,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyjVZ3czSG_0NJ9Mf_No5T5vsaOnPVFW-r_dmfoocUaNDFt_6P-gIpr_aZj5reydAPcgQU7s2MyW0et0nJ-vdTt4PhZ9tKo45JDJ7DqRL6gJLwy_hgJS0sfzQl41v8qLUcSnlmwnM0APMZ4nQ-j7TtFX16-EKRoFVZH4Akfk9HCnKrTC2-XqNrk&pcurl=https://www.catchit.com/tracking/A6-6524-HO-6496_3112202603012027_66800_1500_967_75700_24_payclick/fr/hoteles/6496-0_x?atoken%3Dn1960x9cvxa13xax0x2zzzzzzzzzzzzzz%26utoken%3D1%253A1%253A77778020%253A0%253Ad1a9f%26chash%3Dece35ee3075d820afaad4aec7d4e7bee%26odata%3Dq2lwgpzblhtc6jv81r0y4gv19l89hwhyf97zvn4w9yfy6gngp1td7tzsc0dyddwpjjpld6239dkjqdwlrA6qv8bpl1m9nkg0smlwjlf8m2db49gj4g48zhhf6r485nA3%26craw%3DMjQqKjE3NTUzNioqMl8wXzBfMF8wXzBfMCoqU0EqKk8qKk4qKmZjNDYyZTUzNDUyYmQxMTNiYzdhNjEyYTYyOWUzYWY0KipZ%26fco%3Dfr%26utm_source%3Dgoogle_hotel%26utm_medium%3Dmetabuscadores%26utm_campaign%3Dhoteles-afiliacion%26hotelID%3D6496%26hotel_campaign%3D&s=ALZo0YIouhxQlLjzdfrhGDfyrEBN&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Pilot",
+        "price": 278.01108,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhNBuzTxoXrq-buPYZQVh90YZVJ5K5JytNGpw8yAqYvpZRE0MZsSrRXmyiRlStZ9aC2NDr-LMvBTs3Yqljev4m6XerCZF4l0B64c8-Rhc7DTL-zFztaj3yoJqesguPCBsZHtL-UgCm_mh6rRSDth8q5uEBc5zzyZ6Bfng8-NdYOz4rHgSX4IYFZagevFavgnx3Ym25kWzJS7O_RJjxlK7SZCMk3aGbUO8MH&pcurl=https://pilotplans.com/stays?hotelId%3Dcrowne-plaza-paris-lp27e34%26checkInDate%3D2026-12-31%26checkOutDate%3D2027-01-03%26rooms%3D2-%26currency%3DEUR%26ratePlanId%3D1-g2a-3-3347013-1o1c-5mg-496-1tns-da6a5fdce6%26ua%3Dg%26roomId%3D3347013%26utm_source%3Dgoogle_travel_free%26v%3Dfalse%26utm_campaign%3D%26search_type%3Dlocaluniversal%26google_ads_click_source%3D%26google_ad_click%3Dfalse%26sessionId%3Dmx51pw3t92d1b8d2a7%26rateRuleId%3D%26lp%3Dexplore%26date_type%3Ddefault&s=ALZo0YKqUGvyHJ0PFzP4uPQmI-_L&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Agoda",
+        "price": 318.7604,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyimUO7G1GEavbiNcA-_Ktkzn6IHkkqaWYqfa3ThDBo2ItIhbXhxf9ILS6l8n8SUy79r5DTHzWAAnaDNeLvvuGvEqNeMbeeGIRH_sb43PXn8MGef_u23Ln7dNLkYf08UageKncPP30wpPyMEN6oeaaufU2MnoKxQiPOFq06621hfM1c-ng6bBm3K-WfrQw&pcurl=https://www.agoda.com/partners/partnersearch.aspx?site_id%3D1917614%26CkInDay%3D31%26CkInMonth%3D12%26CkInYear%3D2026%26CkOutDay%3D03%26campaignid%3D%26CkOutMonth%3D01%26CkOutYear%3D2027%26SearchDateType%3Ddefault%26NumberOfAdults%3D2%26LT%3D30%26NumberOfChildren%3D0%26childages%3D%26NumberOfRooms%3D1%26gsite%3Dlocaluniversal%26los%3D3%26PartnerCurrency%3DEUR%26hid%3D152893%26RoomID%3D107762327%26masterRoomId%3D%26PriceTotal%3D956.28%26PriceTax%3D133.03%26PriceFee%3D0.03%26RatePlan%3D0c9ce946-39fb-cb85-8b69-68b1f78f946f%26UserCountry%3DGR%26Currency%3DEUR%26UserDevice%3Ddesktop%26Verif%3Dfalse%26rr%3DEEA%26audience_list%3D%26mcid%3D27800%26booking_source%3Dcpc%26adType%3D0%26mpt%3Dcmt6dTczbW1RL09ob3N4dEJlT1FJYndmblcvdXoyNCtpdEJDeDBmRHVLeVJ0ZTRvaHJxaGRLSlE0MFQyUkN3Y3hhZ1ZpVVlsckJ2Rg%26original_rr%3DEEA%26gaClickSrc%3D%26clickType%3Dhotel%26lang%3Den%26pkgId%3DNoBreakfast_NoDinner_true&s=ALZo0YKRchmoSHm70v1EjFlS9Lg0&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Priceline",
+        "price": 318.75,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhwsqqz2YzWshlq5yWpxPHQ1p7PcyyuCtNrf8BqjuMbp2LetsW-1HlXDpR26-JqGa6pzxVT0zSZZ4yicyY2Mk1_sHMZ5F9pxnNwKZ07Glq21WWf9OpZPPHu0fd7ujsWUHOIAcSq8AksDH1yUY_HeH58nfuVu2CbV1QaaoU-MbLshxkVxAnYlyQrfz2hcOEfjX8&pcurl=https://www.priceline.com/r/?channel%3Dmeta%26product%3Dhotel%26theme%3Dghalistings%26refid%3DPLGOOGLEMSS%26refclickid%3DGR_HP%257C291003_localuniversal_3%257C20261231%257Cdesktop%257Cdefaultdate%7Cpublic%7C%7C%7C30%257C2%257C0%7C0%7CEN%26hotelid%3D291003%26checkin%3D20261231%26checkout%3D20270103%26rooms%3D1%26currency%3DEUR%26cur%3DEUR%26POSCountryCode%3DGR%26taxDisplayMode%3DBP%26cityID%3D3000035827%26adults%3D2%26land%3DL%26metaid%3Dh4eVpJzGMaUMVu-lkoNKy0-DE9FQmkaYAaaI46KjXIZu5WKGY8SxxHharSNAi9Zexh0-ygWjQknb4nLRXlsl_6sqhK9N-6OawOT7Ts3WNx4Gu-I7unWRwxjNCcGVEWLWRk1rNUoCWfWMxiEAipfY0Cl9qkbzYI-JVEL5LMaR4g6H3YykprNhFECMtZ8g0BwVM0SL3FLwjIuAIGsudIpAU6h4zORw3MXWdStZTUxRNFNyuhAfNXUN0GrRDA74kkEzBV44e5p9QBvewbZyjXEQwKV9z19_sT1m4psW5MDfr24iE07yQGQYw5Nec7LnmdZntnD7rGJYhWF0ra-ovV84YOGbxn8KE7gB0GSADKBBEyyTeIPCNNpyFFawpksmg3l1YmTG5JLe7P15QIpjuOvx0LBbdIztO5KBeOfDC7zj16UovaQieTosDE3AM6Dk2XXD%26dblcnt%3Dtrue%26user_num_adults%3D2%26hc%3D1%26pdtax%3D133.00%26pdf%3D0.00%26pdt%3D956.25%26locale%3Den-us%26ad-src%3D%26numChild%3D0&s=ALZo0YKRfdjy9UUIgq-XIqXPTuMv&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Trip.com",
+        "price": 318.7604,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhBE_axeV826CgC127HuEtIScCawDaaJmRyIUGUSshKnKUIQYsZXj10i-8zG1fkFrlzvlGbR9aZTUrt8s7_CEkb3DngHr8tOOuF03daFgEXdCJcS8Hhxn2CctPVumciL6btKOxzxbfix2YGwNp15GpTY-WIg-OUN8Ogvmu31pC1F2AppT8&pcurl=https://gr.trip.com/hotels/redirect?hotelid%3D2113281%26city%3D192%26shoppingid%3DMcXSujfbVPBx%26adult%3D2%26children%3D0%26ages%3D%26checkin%3D2026-12-31%26checkout%3D2027-01-03%26curr%3DEUR%26Allianceid%3D15214%26Sid%3D1680173%26prid%3DLANG_GR%26trip_sub1%3D31_12_2026_3_localuniversal_2113281_GR_desktop_default___0_0-LANG_GR-landing%26hpaopts%3DH4sIAAAAAAAA_-Py5mKSYBJi4mCUcuRYcGPpQQ4hRiMDCYvJQgEcMxgb_zUw7mBkushYLbLO_aFaocNDxjQQeNTr8ILx-KX3Zxk7WWbNBIJIT4cFLIxSPL7JEcGlWWlJYQFOFQqMGi0399xg82AOYrM0czJ0NIuS4WJ2DQ0SNNitzs_9VcZBCsRThPGSWFNzdN2DMl6KdTEyeTCuYmTnYjYwMhRg-sTIj2xuvKUlAMe_dz-2AAAA%26fgt%3D1%26br%3D956.28%26tf%3D133.03%26display%3Dincavg%26locale%3Del_gr%26crn%3D1%26roomid%3D2284416032&s=ALZo0YKqoFHp9PLqqTcnzYiyDZnm&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Qantas Hotels",
+        "price": 322.06158,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyiKR5hmsYJiJEaIW8DbtsRRfeAD3RMXbhuF7Z8-GQ0u8DN-altSv3g66VtyfGXbp1l_NrU9h4XJh38XRp98I6NiBabJCzPt-wum1vVzvo3S7vzmMGVCF2Fiv5uR-h6-GgF1smeLoMFdoHNZegbJVQlKi8aj3csXLQki_biBwTv0a-bX_WQc&pcurl=https://www.qantas.com/hotels/properties/1019601?adults%3D2%26children%3D0%26infants%3D0%26checkIn%3D2026-12-31%26checkOut%3D2027-01-03%26utm_campaign%3DGoogleHotels%26adType%3D0%26utm_medium%3Dorganic-search%26utm_source%3DGoogle-Hotels%26utm_term%3D1019601%26hotelID%3D1019601%26hotel_campaign%3D&s=ALZo0YIf-Srq5bVgXDx5xWlMaq_e&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "HomeToGo",
+        "price": 319.1542,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhER8ELgMzts5Uz_oYR34xLPi6FLM4xPweKUovo7m_FpwGnoQ2ZaAYCy049Q8DbX1UTFVyYKoiLqEapaS62R0Cwyq8k21OCtZ_7fppcuadBl0OdU4ZhI4VUoRY8d7Jn4CyEwVVFe6Y2SX-p2geudbPU3CzrE6FpG-MusS5QeTVjYKT5mFr4IaA&pcurl=https://www.hometogo.com/search/54521dfcbb4bc?arrival%3D2026-12-31%26duration%3D3%26id%3Dza1c81ac6fec88ea9%2540f%2540s%26adults%3D2%26tpp%3Drcsckhfq.6b0efc79%26adword%3Dghf/us/za1c81ac6fec88ea9/ct%3Dhs/n-a/n-a/54521dfcbb4bc%26utm_source%3Dghf%26hl%3Den_GR%26ghf_acc%3Dhtg_ghf%26c%3DEUR%26gValidation%3Dfalse%26gSite%3Dlocaluniversal&s=ALZo0YJ5Mksgj1odnHD12AjmmNwh&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Travelmyth.com",
+        "price": 318.7604,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEygJgLIptJCBKP1it5ub9kJz9m_w37ZCVHK-B6K6FfKeObwhBqFJjDH1zsJ2tyfYhJmfnnv8z2SyKuo1yQ7WNPd7XGcOBpieApYcxWzMO2j_YOteGw7I8cROSpDBS313Ofw2QKGvZnCfeiC7gGQhd9x53cJotU1IRdkUvw2SkrwA-9C2wG9u2ZEvWw&pcurl=https://www.travelmyth.com/entertravelmyth?source%3DGoogle%26h%3D190603%26checkin_day%3D31%26checkin_month%3D12%26checkin_year%3D2026%26checkout_day%3D03%26checkout_month%3D01%26checkout_year%3D2027%26lengthOfStay%3D3%26checkin_day_of_week%3DThursday%26bookingWindow%3D30%26adults%3D2%26children%3D0%26packageId%3Dbb25d22976a128d1f3d6a03a52087446%26device%3Ddesktop%26gsite%3Dlocaluniversal%26prTax%3D0.00%26prTotal%3D956.28%26ratePlanId%3DaCX4zc4Lvs0%26rateRuleId%3Dtaxesincl%26userCountry%3DGR%26userLang%3Den%26cId%3D%26currency%3DEUR%26dateType%3Ddefault%26aId%3D80%26aLabel%3D8010&s=ALZo0YLLo1xUN_LA9SZpqoi36NwP&ap=1",
+        "cancellation_policy": null
+      }
+    ],
+    "nearby_places": [
+      {
+        "name": "Notre-Dame Cathedral of Paris",
+        "transport": "Public transport",
+        "duration": "15 min"
+      },
+      {
+        "name": "Louvre Museum",
+        "transport": "Taxi",
+        "duration": "12 min"
+      },
+      {
+        "name": "The Centre Pompidou",
+        "transport": "Taxi",
+        "duration": "6 min"
+      },
+      {
+        "name": "Musée d'Orsay",
+        "transport": "Taxi",
+        "duration": "23 min"
+      },
+      {
+        "name": "Basilique du Sacré-Cœur de Montmartre",
+        "transport": "Taxi",
+        "duration": "19 min"
+      },
+      {
+        "name": "Montmartre",
+        "transport": "Taxi",
+        "duration": "22 min"
+      },
+      {
+        "name": "Palais Garnier",
+        "transport": "Public transport",
+        "duration": "12 min"
+      },
+      {
+        "name": "Jardin du Luxembourg",
+        "transport": "Taxi",
+        "duration": "23 min"
+      },
+      {
+        "name": "Sainte-Chapelle",
+        "transport": "Public transport",
+        "duration": "13 min"
+      },
+      {
+        "name": "Tuileries Garden",
+        "transport": "Public transport",
+        "duration": "15 min"
+      },
+      {
+        "name": "Eiffel Tower",
+        "transport": "Taxi",
+        "duration": "26 min"
+      },
+      {
+        "name": "Arc de Triomphe",
+        "transport": "Taxi",
+        "duration": "22 min"
+      },
+      {
+        "name": "Moulin Rouge",
+        "transport": "Taxi",
+        "duration": "18 min"
+      },
+      {
+        "name": "Panthéon",
+        "transport": "Taxi",
+        "duration": "18 min"
+      },
+      {
+        "name": "Cimetière du Père-Lachaise",
+        "transport": "Public transport",
+        "duration": "8 min"
+      },
+      {
+        "name": "Gare du Nord",
+        "transport": "Taxi",
+        "duration": "16 min"
+      },
+      {
+        "name": "Gare de Lyon",
+        "transport": "Taxi",
+        "duration": "14 min"
+      },
+      {
+        "name": "Gare de l'Est",
+        "transport": "Taxi",
+        "duration": "7 min"
+      },
+      {
+        "name": "Gare Montparnasse",
+        "transport": "Taxi",
+        "duration": "30 min"
+      },
+      {
+        "name": "Gare d'Austerlitz",
+        "transport": "Taxi",
+        "duration": "13 min"
+      },
+      {
+        "name": "Aéroport de Paris-Charles de Gaulle",
+        "transport": "Taxi",
+        "duration": "37 min"
+      },
+      {
+        "name": "Paris Orly Airport",
+        "transport": "Taxi",
+        "duration": "38 min"
+      },
+      {
+        "name": "Paris Beauvais Airport",
+        "transport": "Taxi",
+        "duration": "1 hr 25 min"
+      },
+      {
+        "name": "Bouillon République",
+        "transport": "Taxi",
+        "duration": "1 min"
+      },
+      {
+        "name": "Picotte",
+        "transport": "Taxi",
+        "duration": "1 min"
+      },
+      {
+        "name": "Mazmez - restaurant d’origine libanaise",
+        "transport": "Public transport",
+        "duration": "6 min"
+      },
+      {
+        "name": "Restaurant TÊT",
+        "transport": "Taxi",
+        "duration": "4 min"
+      },
+      {
+        "name": "Mon Coco",
+        "transport": "Taxi",
+        "duration": "1 min"
+      },
+      {
+        "name": "Les Rupins",
+        "transport": "Public transport",
+        "duration": "6 min"
+      },
+      {
+        "name": "Le Rigodon",
+        "transport": "Taxi",
+        "duration": "5 min"
+      },
+      {
+        "name": "Niní Restaurant",
+        "transport": "Taxi",
+        "duration": "6 min"
+      },
+      {
+        "name": "LArchimede | Restaurant Republique Paris 10 (Canal Saint Martin)",
+        "transport": "Taxi",
+        "duration": "6 min"
+      },
+      {
+        "name": "SUPERBAO PARIS 10",
+        "transport": "Walking",
+        "duration": "4 min"
+      }
+    ],
+    "amenities": [
+      "Wi-Fi",
+      "Air conditioning",
+      "Breakfast",
+      "Restaurant",
+      "Wi-Fi in public areas",
+      "Smoke-free property",
+      "Credit cards",
+      "Cash",
+      "Local shuttle",
+      "Fitness center",
+      "Meeting rooms",
+      "Arabic",
+      "Dutch",
+      "English",
+      "French",
+      "German",
+      "Italian",
+      "Russian",
+      "Spanish",
+      "Bar",
+      "Table service",
+      "Room service",
+      "Breakfast buffet",
+      "Front desk",
+      "Baggage storage",
+      "Concierge",
+      "Currency exchange",
+      "Full-service laundry",
+      "Elevator",
+      "Wake up calls",
+      "Housekeeping",
+      "Accessible",
+      "Accessible elevator",
+      "Pet-friendly",
+      "Dogs allowed",
+      "Refrigerator",
+      "Coffee maker in some rooms",
+      "Private bathroom",
+      "Bathtub in some rooms",
+      "Shower in some rooms"
+    ],
+    "images": [
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLc6DX6bkLW3fTAxefC0kZXhX8TxizE0eta9oS1djeu10-GbREcfSftlIS5HEHYPhxdo6IyzXO2Mu_VA99uDWu_DX3vy3shSyVBLF97mon8irmwoqi7eiaUBd6TRFoQhZO2uff5e1g=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLdM0slkNV-R_eavtLBAeGDSu2bcdajX4tWW4pmcaB6-S7q19-p7pzqIi5HepL9L1wcIS24T51uv6BUWtJ-TFshhEIbM-pLcRKJOyptL8oUqfHV7X-wlGv_baBO6smtyxKdP9P1b=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLfNhoPOPgxMuRwHzM6eOvIvkt-qUDC3ueGDC3qiZLrGJyt4GiN6SkWSt6AGG8EJj-Y1du7NxrGrD_X0G-PgrAPiAXaRt7ACA-nJk9GWn_Z_zgWRh99ww5Tql4a6xdzJoUJ8-WrBXoxLbwNU=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLeFycEkp_AXu5DtERfHVUFO4brqjRWcj-ERv3EdMqW5lesQUN5pABoty3wKz8VGAZLn4ZBgEinihi10Yw1seJk7HXbfABSve2Jb5mopZ7tD8y0SQSXce3_tfwHPTBVzWvgkQU-SFR3BWa8=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLfnycsePphHzo1fCnqQ_WKfMj_5RoGQomNd5oxb4V8jAz24oVBv9RMCtA9e_NyX24vKMnNRlVcJr-tkX_3dO-9ca3RExz0ayJzECw78njgj6nxP8t20k-3PajANYtYb6jICt3El=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLcfUMFEwKa7aSwfTPqKo_fFfXvxNBlbJpvsjJba-YAPghQGDqrj-uGwLYbF24X-_j5ILhRRPoBjUC2PCCm4jXdMFn58gA4jJ_oHSCiyNrx6h2H0cpvVaV9Juc09QUfB_AaFLUf7zuxg1CIN=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLex9oFYUod5GYa08AAwlCG9qfsGJFMOhQavTYMdqfCNBPoBErACYCa6T-NZ9_fqetq3POV7pbtNHvPXcNVAbOEduLTfl9ygIJGJfJYSwmsyPzv95ApdrLflnKWmPrk6bReagNITCC7JR1S6=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLeX7xTq5Q44Jklp6Zk50aPxtlW6lQDRLm3XGqljv_PnfVIOdWii-TqDXS5EAXmOvb6N1cZCQFT_0lKN8V4YycZpFevRLugepPkECG-jDERMM5fumjRL1JHBDU3Mawjv5vEX1Pc=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLcW9jsahZThmC7rdXBXyQs4jrRsaCp_cMOMdlLHKrloPb3gdaOSNbGhPzaqESPZ6WB4zO-T3oBlkTMD7p4NgA2bv6b2yPJbz0cm53s0mQIsqZDgbAVlqr74Xc3UeoRGEkZYZ_4AqV8020fj=s287-w287-h192-n-k-no-v1"
+    ],
+    "property_token": "ChgI5sC219yo3969ARoLL2cvMXY4aF9yYmoQAQ",
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6DX6bkLW3fTAxefC0kZXhX8TxizE0eta9oS1djeu10-GbREcfSftlIS5HEHYPhxdo6IyzXO2Mu_VA99uDWu_DX3vy3shSyVBLF97mon8irmwoqi7eiaUBd6TRFoQhZO2uff5e1g=s150-w92-h150-n-k-no"
+  }
+}
