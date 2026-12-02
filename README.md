@@ -205,7 +205,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/details.mjs) · [cURL](examples/curl/details.sh) · [Output sample](output-samples/details.json) (19 KB)
+[Node.js](examples/nodejs/details.mjs) · [cURL](examples/curl/details.sh) · [Output sample](output-samples/details.json) (27 KB)
 
 ## Example output
 
@@ -215,7 +215,31 @@ A real response from `GET /v1/google/hotels/search`, trimmed to the first items 
 {
   "properties": [
     {
-      "name": "JO&JOE Paris Gentilly",
+      "name": "Generator Paris",
+      "description": null,
+      "address": null,
+      "gps_coordinates": null,
+      "hotel_class": null,
+      "eco_certified": false,
+      "check_in_time": null,
+      "check_out_time": null,
+      "overall_rating": 4.1,
+      "reviews_count": 9500,
+      "rate_per_night": {
+        "lowest": 52.364582,
+        "extracted": 52.0,
+        "currency": "EUR"
+      },
+      "total_rate": null,
+      "prices": [],
+      "nearby_places": [],
+      "amenities": [],
+      "images": [],
+      "property_token": "ChkI7_q93r2s8vwRGg0vZy8xMWI2d20xeTBqEAE",
+      "thumbnail": null
+    },
+    {
+      "name": "Aparthotel Adagio Paris Suresnes Longchamp",
       "description": null,
       "address": null,
       "gps_coordinates": null,
@@ -224,10 +248,10 @@ A real response from `GET /v1/google/hotels/search`, trimmed to the first items 
       "check_in_time": null,
       "check_out_time": null,
       "overall_rating": 4.4,
-      "reviews_count": 5600,
+      "reviews_count": 510,
       "rate_per_night": {
-        "lowest": 98.0,
-        "extracted": null,
+        "lowest": 72.16927,
+        "extracted": 72.0,
         "currency": "EUR"
       },
       "total_rate": null,
@@ -235,31 +259,7 @@ A real response from `GET /v1/google/hotels/search`, trimmed to the first items 
       "nearby_places": [],
       "amenities": [],
       "images": [],
-      "property_token": "ChkIy5q-tZ-KsLYZGg0vZy8xMWd5MXR3Y2d6EAE",
-      "thumbnail": null
-    },
-    {
-      "name": "Hôtel Mercure Paris Boulogne",
-      "description": null,
-      "address": null,
-      "gps_coordinates": null,
-      "hotel_class": null,
-      "eco_certified": false,
-      "check_in_time": null,
-      "check_out_time": null,
-      "overall_rating": 4.3,
-      "reviews_count": 2600,
-      "rate_per_night": {
-        "lowest": 122.0,
-        "extracted": null,
-        "currency": "EUR"
-      },
-      "total_rate": null,
-      "prices": [],
-      "nearby_places": [],
-      "amenities": [],
-      "images": [],
-      "property_token": "ChgI__blh8L-mBcaDS9nLzExbDlzZ2R3ZDkQAQ",
+      "property_token": "ChoI9db2wabUmtmXARoNL2cvMTFuZl8zdDVwbRAB",
       "thumbnail": null
     }
   ],

@@ -14,105 +14,168 @@
     "overall_rating": 4.1,
     "reviews_count": 3031,
     "rate_per_night": {
-      "lowest": 217.30208,
-      "extracted": 217.0,
+      "lowest": 194.69792,
+      "extracted": 195.0,
       "currency": "EUR"
     },
     "total_rate": {
-      "lowest": 651.90625,
-      "extracted": 652.0,
+      "lowest": 584.09375,
+      "extracted": 584.0,
       "currency": "EUR"
     },
     "prices": [
       {
         "source": "Hotels.com",
-        "price": 318.7604,
+        "price": 230.76042,
         "currency": "EUR",
-        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi6t9KqjbOYAxUMloMHHTncKjsYACICCAEQCBoCZWY&co=1&ase=2&gclid=EAIaIQobChMIurfSqo2zmAMVDJaDBx053Co7EAoYASABEgKA7_D_BwE&category=acrcp_v1_48&sig=AOD64_1en9IQcZYJ6zfmgjb1PFVscZePvA&adurl",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjBgIeUt7OYAxUm0kQHHWy0Eb0YACICCAEQKRoCZWY&co=1&ase=2&gclid=EAIaIQobChMIwYCHlLezmAMVJtJEBx1stBG9EAoYASABEgK3GvD_BwE&category=acrcp_v1_48&sig=AOD64_2BTPJ3keaHBo1jl_6pxCU5zHNB3Q&adurl",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Expedia.de",
+        "price": 230.76042,
+        "currency": "EUR",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjBgIeUt7OYAxUm0kQHHWy0Eb0YACICCAEQARoCZWY&co=1&ase=2&gclid=EAIaIQobChMIwYCHlLezmAMVJtJEBx1stBG9EAoYAiABEgLmGPD_BwE&category=acrcp_v1_48&sig=AOD64_0wKrw2E5VyNgH_kBpYEg3ZgF8eFA&adurl",
         "cancellation_policy": null
       },
       {
         "source": "TUI.com",
-        "price": 269.66666,
+        "price": 228.66667,
         "currency": "EUR",
-        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi6t9KqjbOYAxUMloMHHTncKjsYACICCAEQARoCZWY&co=1&ase=2&gclid=EAIaIQobChMIurfSqo2zmAMVDJaDBx053Co7EAoYAiABEgKxTfD_BwE&category=acrcp_v1_48&sig=AOD64_03RkqwFhwUjYNgMpPxLEbKModHBQ&adurl",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjBgIeUt7OYAxUm0kQHHWy0Eb0YACICCAEQUhoCZWY&co=1&ase=2&gclid=EAIaIQobChMIwYCHlLezmAMVJtJEBx1stBG9EAoYAyABEgI7PvD_BwE&category=acrcp_v1_48&sig=AOD64_2dXT1IvMRsB25XUx_x2U_33HubpA&adurl",
+        "cancellation_policy": null
+      },
+      {
+        "source": "CHECK24.de",
+        "price": 230.76042,
+        "currency": "EUR",
+        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwjBgIeUt7OYAxUm0kQHHWy0Eb0YACICCAEQJxoCZWY&co=1&ase=2&gclid=EAIaIQobChMIwYCHlLezmAMVJtJEBx1stBG9EAoYBCABEgJ7lfD_BwE&category=acrcp_v1_48&sig=AOD64_1qprzq41sRdupdGofsShjcu-WFyA&adurl",
         "cancellation_policy": null
       },
       {
         "source": "Crowne Plaza Paris - Republique by IHG",
-        "price": 262.7604,
+        "price": 230.76042,
         "currency": "EUR",
-        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi6t9KqjbOYAxUMloMHHTncKjsYACICCAEQFxoCZWY&co=1&ase=2&gclid=EAIaIQobChMIurfSqo2zmAMVDJaDBx053Co7EAoYAyABEgK1vPD_BwE&category=acrcp_v1_48&sig=AOD64_0QSJ5jrYMtQen4U_J9RVSCUKdvUg&adurl",
-        "cancellation_policy": null
-      },
-      {
-        "source": "Booking.com",
-        "price": 318.7604,
-        "currency": "EUR",
-        "link": "https://www.google.com/aclk?sa=l&ai=DChsSEwi6t9KqjbOYAxUMloMHHTncKjsYACICCAEQAxoCZWY&co=1&ase=2&gclid=EAIaIQobChMIurfSqo2zmAMVDJaDBx053Co7EAoYBCABEgKQzfD_BwE&category=acrcp_v1_48&sig=AOD64_3gpj7x0XANgsUIWw7mXxMMWHzzUA&adurl",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhVP_kRwHfeNkCgkjcec685fuWOLFxu0Bp2d0aIckYbI03GPBj-sJNYS7eKvu-qbv1jsYdhRe3BEM_2j0oyDl09xNKnmyDLuFa4VJ1Ei5UMfFYoreivDrPA47ouhhEPJKnRWJXWDrHwx5iP-q44c2_0ZLgwF26UE_soztqnpBCiEaLW&pcurl=https://www.ihg.com/redirect?path%3Drates%26brandCode%3D6c%26localeCode%3Den%26regionCode%3DDE%26currency%3DEUR%26rate%3D194.42%26hotelCode%3DPARDL%26checkInDate%3D01%26checkInMonthYear%3D012027%26checkOutDate%3D04%26checkOutMonthYear%3D012027%26numberOfAdults%3D2%26numberOfChildren%3D0%26agesOfChildren%3D%26numberOfRooms%3D1%26cm_mmc%3Dhpa_free_META_CP_PARDL_desktop%26trso%3DMT_Google_PARDL_DE_Free-Meta%26glat%3DFREE%26selectedRatePlan%3DCSTNIDCYB%26prid%3D%26partnerAdType%3Dfree%26userDeviceType%3Ddesktop%26userCountryCode%3DDE%26partnerAdSite%3Dlocaluniversal%26partnerCurrencyCode%3DEUR%26partnerDateType%3Ddefault%26userSelectedRatePlan%3DCSTNIDCYB%26partnerClickType%3Dhotel%26partnerVerification%3Dfalse%26userBookingWindow%3D30%26partnerRateShown%3D194.42%26partnerTotalRateShown%3D692.28%26adjustMonth%3Dtrue%26mktgvar%3Dhpa_free_DE_desktop_PARDL_localuniversal_3_EUR_2027-01-01_default___FALSE_CSTNIDCYB%26clk_src%3D%26isHotelCampaign%3Dtrue%26channel%3DGHPA&s=ALZo0YLmFqfSg69VyJTkU7Fqe71F&ap=1",
         "cancellation_policy": null
       },
       {
         "source": "Super.com",
-        "price": 217.30208,
+        "price": 194.69792,
         "currency": "EUR",
-        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyg2ZNqTTRiu4MS80MuN5qyleU3lqQshBmaro5BTMU7C0KBy5L-HH65gkVgW23Qm8XNDAZCyASOi8a1cEU0sukpt28ys1Rvfz9Q5sZG57IcBZt1tT5lG8Pg2Z05yF9CLMysG2rfi48ai8G89VDhpxle6PTtHB2cE1I4Dk18eMsA7F6hu1BNcNRvUAQ&pcurl=https://www.super.com/travel/transition/?data%3Dprice%3D546.36%2526total_price%3D600.99%2526retail_price%3D884.27%2526retail_total_price%3D972.69%2526surcharge%3D50.93%2526request_id%3D10255043377780332544%2526ps%3D30762203%2526pb%3D0-slAkZlDjP06IhVxwa_7Cm6ZCkblpLrQ2St7w_bzUjRwBmYzIIU7RxgH4qhIuTKfFrM7S_9Y_NgfrTQCQeDnf5nAHSb7viSTIwgV6be-WT3SalaeDGqNWw1wC6GtgWodmvq2TZdT-verGIA_vDtaK5r6MyfD9rJTX3RvF4aEIY%25253D%2526gha_pull_request%3DTrue%2526alwd_rand%3Dfalse%2526gt%3D1796126394%2526sg%3DK8-Hi%2526sid%3DGHA_MD6%2526cmab_id%3D33%2526ib%3Dfalse%2526all_inclusive%3Dfalse%26utm_source%3Dgha%26utm_content%3Dlocaluniversal%26currency%3DEUR%26user_country%3DGR%26verification%3Dfalse%26rate_rule_ids%3D%26date_type%3Ddefault%26rate_rule_id%3Dsignedout_desktop%26display_currency%3DEUR%26display_all_inclusive_price%3D651.91%26checkin_at%3D2026-12-31%26checkout_at%3D2027-01-03%26provider_hotel_id%3D10004026476%26provider%3Dhtl%26num_adults%3D2%26children%3D%5B%5D%26hotel_campaign%3D%26utm_campaign%3D%26user_locale%3Den-GR%26user_list_id%3D%26utm_medium%3Dorganic%26utm_id%3Dgha_organic&s=ALZo0YIruCDIII9UOH1v8X4WFWWm&ap=1",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhwkUz7D2jV708mYdzQ35MFeEDrUM3BIwZQ0gcYh8bdiR8eAaHCe3MjL1ubRYpn0FuDuECoC5EUZyRalGJ7X9hSjJ9spS0fx5lgs06VmjezfcSGVQRskPntPjVGS_1qJ0Kc6Tu90SLXxusErVvvi2qJluihCGpSrl87smXS_-BTXlvWRha5xMjgfw&pcurl=https://www.super.com/travel/transition/?data%3Dprice%3D484.7%2526total_price%3D533.17%2526retail_price%3D775.18%2526retail_total_price%3D852.69%2526surcharge%3D50.93%2526request_id%3D12648291847858563072%2526ps%3D30762203%2526pb%3D0-slAkZlDjP06IhVxwa_7FtQVxcpf8Gvib9Qm53FJwTh0jXCEwErdiF93f0JcGnHomPdOKaqrgXnALphqimgsOlrTa-ajSqbrWBjW_f8abDEH79ioy5WUpltCuKIzDYMOm_-KNQklV2QuvhZ99dnjIDmGoLwBxcY_A1_8LGHQnU%25253D%2526gha_pull_request%3DTrue%2526alwd_rand%3Dfalse%2526gt%3D1796127071%2526sg%3Dit8SX%2526sid%3DGHA_MD4%2526cmab_id%3D33%2526ib%3Dfalse%2526all_inclusive%3Dfalse%26utm_source%3Dgha%26utm_content%3Dlocaluniversal%26currency%3DEUR%26user_country%3DDE%26verification%3Dfalse%26rate_rule_ids%3D%26date_type%3Ddefault%26rate_rule_id%3Dsignedout_desktop%26display_currency%3DEUR%26display_all_inclusive_price%3D584.09%26checkin_at%3D2027-01-01%26checkout_at%3D2027-01-04%26provider_hotel_id%3D10004026476%26provider%3Dhtl%26num_adults%3D2%26children%3D%5B%5D%26hotel_campaign%3D%26utm_campaign%3D%26user_locale%3Den-DE%26user_list_id%3D%26utm_medium%3Dorganic%26utm_id%3Dgha_organic&s=ALZo0YLchs2v274CCgLTCP97gszU&ap=1",
         "cancellation_policy": null
       },
       {
-        "source": "Catchit.com",
-        "price": 269.4271,
+        "source": "Evendo",
+        "price": 197.89494,
         "currency": "EUR",
-        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyjVZ3czSG_0NJ9Mf_No5T5vsaOnPVFW-r_dmfoocUaNDFt_6P-gIpr_aZj5reydAPcgQU7s2MyW0et0nJ-vdTt4PhZ9tKo45JDJ7DqRL6gJLwy_hgJS0sfzQl41v8qLUcSnlmwnM0APMZ4nQ-j7TtFX16-EKRoFVZH4Akfk9HCnKrTC2-XqNrk&pcurl=https://www.catchit.com/tracking/A6-6524-HO-6496_3112202603012027_66800_1500_967_75700_24_payclick/fr/hoteles/6496-0_x?atoken%3Dn1960x9cvxa13xax0x2zzzzzzzzzzzzzz%26utoken%3D1%253A1%253A77778020%253A0%253Ad1a9f%26chash%3Dece35ee3075d820afaad4aec7d4e7bee%26odata%3Dq2lwgpzblhtc6jv81r0y4gv19l89hwhyf97zvn4w9yfy6gngp1td7tzsc0dyddwpjjpld6239dkjqdwlrA6qv8bpl1m9nkg0smlwjlf8m2db49gj4g48zhhf6r485nA3%26craw%3DMjQqKjE3NTUzNioqMl8wXzBfMF8wXzBfMCoqU0EqKk8qKk4qKmZjNDYyZTUzNDUyYmQxMTNiYzdhNjEyYTYyOWUzYWY0KipZ%26fco%3Dfr%26utm_source%3Dgoogle_hotel%26utm_medium%3Dmetabuscadores%26utm_campaign%3Dhoteles-afiliacion%26hotelID%3D6496%26hotel_campaign%3D&s=ALZo0YIouhxQlLjzdfrhGDfyrEBN&ap=1",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyjlslybjO3dbMDHmZ9mQGqEqlBn1xiw1cKYd3z_lOcNXaZ-oNsM0O2flFHX2IXGborrPdbQLABKLfBagaH2FWZdUuUkSf931iR1SouEnQXxxHHNJJzRD_YG_5dLKLt-bB1_im6UbvjiIJaLeKYIs0RxE5y9zWAVxIWavAJJMISNo9DspGB2wuVILnfDuxaKmw&pcurl=https://evendo.com/stays/crowne-plaza-paris-republique-an-ihg-hotel/00323351?check_in%3D2027-01-01%26check_out%3D2027-01-04%26who%3D%255B%257B%2522adults%2522:2,%2522children%2522:%255B%255D%257D%255D%26currency%3DEUR%26language%3Den%26country%3DDE%26utm_source%3Dgoogle%26utm_medium%3Dgooglehotels%26utm_campaign%3Dlocaluniversal%26pdtax%3D100.06%26pdtotal%3D593.68%26prid%3D&s=ALZo0YJ_z-HRBTsOR_9_GRC3xCi1&ap=1",
         "cancellation_policy": null
       },
       {
-        "source": "Pilot",
-        "price": 278.01108,
+        "source": "Booking.com",
+        "price": 230.76042,
         "currency": "EUR",
-        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhNBuzTxoXrq-buPYZQVh90YZVJ5K5JytNGpw8yAqYvpZRE0MZsSrRXmyiRlStZ9aC2NDr-LMvBTs3Yqljev4m6XerCZF4l0B64c8-Rhc7DTL-zFztaj3yoJqesguPCBsZHtL-UgCm_mh6rRSDth8q5uEBc5zzyZ6Bfng8-NdYOz4rHgSX4IYFZagevFavgnx3Ym25kWzJS7O_RJjxlK7SZCMk3aGbUO8MH&pcurl=https://pilotplans.com/stays?hotelId%3Dcrowne-plaza-paris-lp27e34%26checkInDate%3D2026-12-31%26checkOutDate%3D2027-01-03%26rooms%3D2-%26currency%3DEUR%26ratePlanId%3D1-g2a-3-3347013-1o1c-5mg-496-1tns-da6a5fdce6%26ua%3Dg%26roomId%3D3347013%26utm_source%3Dgoogle_travel_free%26v%3Dfalse%26utm_campaign%3D%26search_type%3Dlocaluniversal%26google_ads_click_source%3D%26google_ad_click%3Dfalse%26sessionId%3Dmx51pw3t92d1b8d2a7%26rateRuleId%3D%26lp%3Dexplore%26date_type%3Ddefault&s=ALZo0YKqUGvyHJ0PFzP4uPQmI-_L&ap=1",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyiaejM-Dj5C0ygYjqGSaj_v-rTYJC9DuhG1ijZCIGDluEEWpUgIbFBj-jqZoGy5EIOL5ZeaNyxWAHEwtOB8bCWda05OadA1jNi3NCdwpabK6TZJw7eAnrfpaWuu48s9ibBSeEVRKAfl7XBbdYmMYM3jVkSD6B_YA4_A0eAZy1Mv7Y9nYfuQ9yn2KEGRvuhaiVoOcA&pcurl=https://www.booking.com/searchresults.en.html?dest_id%3D57422%26highlighted_hotels%3D57422%26dest_type%3Dhotel%26checkin%3D2027-01-01%26checkout%3D2027-01-04%26group_adults%3D2%26req_adults%3D2%26show_room%3D5742201_95443353_2_34_0%26lang%3Den%26selected_currency%3DEUR%26exrt%3D1.00000000%26ext_price_total%3D692.28%26ext_price_tax%3D109.03%26xfc%3DEUR%26hca%3Dm%26group_children%3D0%26req_children%3D0%26%26ts%3D1796168372%26no_rooms%3D1%26edgtid%3DxoVscXSnQdGxLcDObQ-YwA%26efpc%3DZBtgppKzCh8%26utm_source%3Dmetagha%26utm_medium%3Dlocaluniversal%26utm_campaign%3DDE%26utm_term%3Dhotel-57422%26utm_content%3Ddev-desktop_los-3_bw-30_dow-Friday_defdate-1_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-10_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20270101_ppt-0%26aid%3D2127499%26label%3Dmetagha-link-LUDE-hotel-57422_dev-desktop_los-3_bw-30_dow-Friday_defdate-1_room-0_gstadt-2_rateid-public_aud-0_gacid-_mcid-10_ppa-0_clrid-0_ad-0_gstkid-0_checkin-20270101_ppt-0&s=ALZo0YLrRrkrOKq4p686vKbIwOow&ap=1",
         "cancellation_policy": null
       },
       {
         "source": "Agoda",
-        "price": 318.7604,
+        "price": 230.76042,
         "currency": "EUR",
-        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyimUO7G1GEavbiNcA-_Ktkzn6IHkkqaWYqfa3ThDBo2ItIhbXhxf9ILS6l8n8SUy79r5DTHzWAAnaDNeLvvuGvEqNeMbeeGIRH_sb43PXn8MGef_u23Ln7dNLkYf08UageKncPP30wpPyMEN6oeaaufU2MnoKxQiPOFq06621hfM1c-ng6bBm3K-WfrQw&pcurl=https://www.agoda.com/partners/partnersearch.aspx?site_id%3D1917614%26CkInDay%3D31%26CkInMonth%3D12%26CkInYear%3D2026%26CkOutDay%3D03%26campaignid%3D%26CkOutMonth%3D01%26CkOutYear%3D2027%26SearchDateType%3Ddefault%26NumberOfAdults%3D2%26LT%3D30%26NumberOfChildren%3D0%26childages%3D%26NumberOfRooms%3D1%26gsite%3Dlocaluniversal%26los%3D3%26PartnerCurrency%3DEUR%26hid%3D152893%26RoomID%3D107762327%26masterRoomId%3D%26PriceTotal%3D956.28%26PriceTax%3D133.03%26PriceFee%3D0.03%26RatePlan%3D0c9ce946-39fb-cb85-8b69-68b1f78f946f%26UserCountry%3DGR%26Currency%3DEUR%26UserDevice%3Ddesktop%26Verif%3Dfalse%26rr%3DEEA%26audience_list%3D%26mcid%3D27800%26booking_source%3Dcpc%26adType%3D0%26mpt%3Dcmt6dTczbW1RL09ob3N4dEJlT1FJYndmblcvdXoyNCtpdEJDeDBmRHVLeVJ0ZTRvaHJxaGRLSlE0MFQyUkN3Y3hhZ1ZpVVlsckJ2Rg%26original_rr%3DEEA%26gaClickSrc%3D%26clickType%3Dhotel%26lang%3Den%26pkgId%3DNoBreakfast_NoDinner_true&s=ALZo0YKRchmoSHm70v1EjFlS9Lg0&ap=1",
-        "cancellation_policy": null
-      },
-      {
-        "source": "Priceline",
-        "price": 318.75,
-        "currency": "EUR",
-        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhwsqqz2YzWshlq5yWpxPHQ1p7PcyyuCtNrf8BqjuMbp2LetsW-1HlXDpR26-JqGa6pzxVT0zSZZ4yicyY2Mk1_sHMZ5F9pxnNwKZ07Glq21WWf9OpZPPHu0fd7ujsWUHOIAcSq8AksDH1yUY_HeH58nfuVu2CbV1QaaoU-MbLshxkVxAnYlyQrfz2hcOEfjX8&pcurl=https://www.priceline.com/r/?channel%3Dmeta%26product%3Dhotel%26theme%3Dghalistings%26refid%3DPLGOOGLEMSS%26refclickid%3DGR_HP%257C291003_localuniversal_3%257C20261231%257Cdesktop%257Cdefaultdate%7Cpublic%7C%7C%7C30%257C2%257C0%7C0%7CEN%26hotelid%3D291003%26checkin%3D20261231%26checkout%3D20270103%26rooms%3D1%26currency%3DEUR%26cur%3DEUR%26POSCountryCode%3DGR%26taxDisplayMode%3DBP%26cityID%3D3000035827%26adults%3D2%26land%3DL%26metaid%3Dh4eVpJzGMaUMVu-lkoNKy0-DE9FQmkaYAaaI46KjXIZu5WKGY8SxxHharSNAi9Zexh0-ygWjQknb4nLRXlsl_6sqhK9N-6OawOT7Ts3WNx4Gu-I7unWRwxjNCcGVEWLWRk1rNUoCWfWMxiEAipfY0Cl9qkbzYI-JVEL5LMaR4g6H3YykprNhFECMtZ8g0BwVM0SL3FLwjIuAIGsudIpAU6h4zORw3MXWdStZTUxRNFNyuhAfNXUN0GrRDA74kkEzBV44e5p9QBvewbZyjXEQwKV9z19_sT1m4psW5MDfr24iE07yQGQYw5Nec7LnmdZntnD7rGJYhWF0ra-ovV84YOGbxn8KE7gB0GSADKBBEyyTeIPCNNpyFFawpksmg3l1YmTG5JLe7P15QIpjuOvx0LBbdIztO5KBeOfDC7zj16UovaQieTosDE3AM6Dk2XXD%26dblcnt%3Dtrue%26user_num_adults%3D2%26hc%3D1%26pdtax%3D133.00%26pdf%3D0.00%26pdt%3D956.25%26locale%3Den-us%26ad-src%3D%26numChild%3D0&s=ALZo0YKRfdjy9UUIgq-XIqXPTuMv&ap=1",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyiLn2VByNYpsHhfI_0uKcLaS2d6gcnBzdoISQ-jBsQ40inWEaKGi72suWmYScvhB-hyDzJqeJ5QfUjKMwXDLOLlOj92HfcCQqnP-uu5PNm98C-ccayAG-in7QYI-9zwXVO5mrLp_OX-cN5ni4-uuX0fvUaudeftieGq7rmEdWFIVJB8bK7imjolFjoXRw&pcurl=https://www.agoda.com/partners/partnersearch.aspx?site_id%3D1917614%26CkInDay%3D01%26CkInMonth%3D01%26CkInYear%3D2027%26CkOutDay%3D04%26campaignid%3D%26CkOutMonth%3D01%26CkOutYear%3D2027%26SearchDateType%3Ddefault%26NumberOfAdults%3D2%26LT%3D30%26NumberOfChildren%3D0%26childages%3D%26NumberOfRooms%3D1%26gsite%3Dlocaluniversal%26los%3D3%26PartnerCurrency%3DEUR%26hid%3D152893%26RoomID%3D1621260580%26masterRoomId%3D%26PriceTotal%3D692.28%26PriceTax%3D109.03%26PriceFee%3D0.03%26RatePlan%3Ddcc1b244-a92e-29e2-1ee0-2db00cfd8977%26UserCountry%3DDE%26Currency%3DEUR%26UserDevice%3Ddesktop%26Verif%3Dfalse%26rr%3DEEA%26audience_list%3D%26mcid%3D27800%26booking_source%3Dcpc%26adType%3D0%26mpt%3DcjhaeEc5cHVzNmdSa2dpcjdtZ1FwQ2N4UGpGWDFNTXNUa3p2RDF2RXMrbzY1WWhnNW9sYXR3UFRLVkhlcGtuVUx0YmVJNzZzb2h5c0VBPT0%26original_rr%3DEEA%26gaClickSrc%3D%26clickType%3Dhotel%26lang%3Den%26pkgId%3DNoBreakfast_NoDinner_false&s=ALZo0YIOaFd3UhcNh0uP6gMAQ-dZ&ap=1",
         "cancellation_policy": null
       },
       {
         "source": "Trip.com",
-        "price": 318.7604,
+        "price": 230.76042,
         "currency": "EUR",
-        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhBE_axeV826CgC127HuEtIScCawDaaJmRyIUGUSshKnKUIQYsZXj10i-8zG1fkFrlzvlGbR9aZTUrt8s7_CEkb3DngHr8tOOuF03daFgEXdCJcS8Hhxn2CctPVumciL6btKOxzxbfix2YGwNp15GpTY-WIg-OUN8Ogvmu31pC1F2AppT8&pcurl=https://gr.trip.com/hotels/redirect?hotelid%3D2113281%26city%3D192%26shoppingid%3DMcXSujfbVPBx%26adult%3D2%26children%3D0%26ages%3D%26checkin%3D2026-12-31%26checkout%3D2027-01-03%26curr%3DEUR%26Allianceid%3D15214%26Sid%3D1680173%26prid%3DLANG_GR%26trip_sub1%3D31_12_2026_3_localuniversal_2113281_GR_desktop_default___0_0-LANG_GR-landing%26hpaopts%3DH4sIAAAAAAAA_-Py5mKSYBJi4mCUcuRYcGPpQQ4hRiMDCYvJQgEcMxgb_zUw7mBkushYLbLO_aFaocNDxjQQeNTr8ILx-KX3Zxk7WWbNBIJIT4cFLIxSPL7JEcGlWWlJYQFOFQqMGi0399xg82AOYrM0czJ0NIuS4WJ2DQ0SNNitzs_9VcZBCsRThPGSWFNzdN2DMl6KdTEyeTCuYmTnYjYwMhRg-sTIj2xuvKUlAMe_dz-2AAAA%26fgt%3D1%26br%3D956.28%26tf%3D133.03%26display%3Dincavg%26locale%3Del_gr%26crn%3D1%26roomid%3D2284416032&s=ALZo0YKqoFHp9PLqqTcnzYiyDZnm&ap=1",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyj1pljVNe-3ks2HVzP6TWQrj63Fh_hV5BbkqUC9m_0MyCFziZydgAQ5mhvUpKHl1CCW0bzAL3IwcirDjV9Wu9jVH-VIdYLUtwXguegH-VSq-l-vW43ClEDhk7YX2rLR2TqrkiYGcLp1apB3TqlzQwQvh-c5hND3wjEJHl_3v-iz2IdZHo4&pcurl=https://de.trip.com/hotels/redirect?hotelid%3D2113281%26city%3D192%26shoppingid%3DMrn_eN1eoo8S%26adult%3D2%26children%3D0%26ages%3D%26checkin%3D2027-01-01%26checkout%3D2027-01-04%26curr%3DEUR%26Allianceid%3D15214%26Sid%3D1349494%26locale%3Dde_de%26prid%3DLANG_DE%26trip_sub1%3D01_01_2027_3_localuniversal_2113281_DE_desktop_default___0_0-LANG_DE-landing%26hpaopts%3DH4sIAAAAAAAA_-Py4mKSYBJi4mCUcuD49PD9H1YhRiMDCYvJQgEcMxgb_zUw7mBkusj4TSOm_5BvhsNDxjQQWNTq8ILx_6uFzJ0ss2YCQaSnwwIWRike36K8-FQ_w9T8fItgBUaN_k17b7B5MAexWTobmRs4RclwMbuGBgka7Fbn5_4q4yAF4inCeEmsKam6Lq4Zr8S6GJk8GFcxsnMxGxgZCjB9YuRHNjfeyAQAkq1c5bUAAAA%26fgt%3D1%26br%3D692.28%26tf%3D109.03%26display%3Dincavg%26crn%3D1%26roomid%3D1604055282%26allianceid%3D15214%26sid%3D1349494&s=ALZo0YJL-Evd3uh1naX4c-T9vTqY&ap=1",
         "cancellation_policy": null
       },
       {
-        "source": "Qantas Hotels",
-        "price": 322.06158,
+        "source": "Clicktrip.com",
+        "price": 205.21875,
         "currency": "EUR",
-        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyiKR5hmsYJiJEaIW8DbtsRRfeAD3RMXbhuF7Z8-GQ0u8DN-altSv3g66VtyfGXbp1l_NrU9h4XJh38XRp98I6NiBabJCzPt-wum1vVzvo3S7vzmMGVCF2Fiv5uR-h6-GgF1smeLoMFdoHNZegbJVQlKi8aj3csXLQki_biBwTv0a-bX_WQc&pcurl=https://www.qantas.com/hotels/properties/1019601?adults%3D2%26children%3D0%26infants%3D0%26checkIn%3D2026-12-31%26checkOut%3D2027-01-03%26utm_campaign%3DGoogleHotels%26adType%3D0%26utm_medium%3Dorganic-search%26utm_source%3DGoogle-Hotels%26utm_term%3D1019601%26hotelID%3D1019601%26hotel_campaign%3D&s=ALZo0YIf-Srq5bVgXDx5xWlMaq_e&ap=1",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyjwugExypD7zWZybyLLKF3K0QfKm-orxNTIoqBJ29HdmgdCnP3m7Edsf7ikzXumG1nrZ5nBlmN9J3niyW97dssimK1EqYxcY6_PjZZ5iJiutn5d8L0G4K8dGxEo35KUZjx7eCb9SWYjCsKq5Wi8mIRcOzfRP3FsYdpKHjMT7xCghZlz1xuBZXuzLmSIYKAc80ba3a-wm3Q&pcurl=https://clicktrip.com/hotels/details/AshUtTOxpRtZOa-xumxMErgb_NHQfcZDZMeARaYpUSlHUlKQUnOwlXsLQbWFWlrqZ4lZhJ8-Vl6yjfZZCuCudhC5MbCiUBXx7hSW9_1Uol3ekF8xVk2r3wk5W7doHRIH0?locale%3Den%26currency%3DEUR%26pos%3DDE%26date_type%3Ddefault%26taf%3DzVloJp4Yhq6APm5LFEfbr9HfW_5hHmSkqSnW2uIAzmgMdIOqllDT8SF1YHHFpVSH0%26verification%3Dfalse%26clk_src%3D%26utm_source%3Dgha%26rate_rule_id%3D&s=ALZo0YLWkJDYf9Y272VLsCYrcUyP&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "HolidayCheck.de",
+        "price": 233.33333,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEygoWecJJBKlG4G4TGR2xxfS5eHvHKvGoE2OYaL6UUSknr-uVRpFpui1Hx4lyMglq7msayUPhCTGHOXtotqGYNDCi3UUydnaehWxczerKz-wE6rQrN6ebK39RpoUzyzE4LDtBCkLMd02got-n4ZCKs3KDED3D5i7ro8KXGujF-5wLZj5-RQqfzjnr1g8&pcurl=https://www.holidaycheck.de/ho/angebote-/cbe7d6a1-493b-3aa6-b2ce-6141d3606591/hotelonly?_offer%3Dadults:2,departureDate:2027-01-01,duration:3,returnDate:2027-01-04,travelkind:hotelonly%26meta_touroperator%3D~35d56e6b-187f-3564-95a8-a6d5270f2cb5%26utm_source%3Dgoogle_hotel_ads%26utm_medium%3Dmetasearch%26utm_campaign%3Dgha_%26utm_term%3Duuid_cbe7d6a1-493b-3aa6-b2ce-6141d3606591_en_DE_false%26trv_dp%3D700.00&s=ALZo0YLtjBxBwM0NJD6iecjI0cHo&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Pilot",
+        "price": 222.4933,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyjgRJwzDJG2SIvy6VpkpMFUQ6NOxX3YjCPaYuS33-P-sA9QOUNSLTTRYTo3RAAfj7qwGJMaAksyXVcymuIadHR-Hm4FwGTv2HgsGowvV18HV96moaQpy8u1ivBlZGgkbDbv8tg0LSrUth9GPYzf3OHtAkQkwSVN9Rm8EtRz5DUrQoJNoB_x9ihgzt8y_iA3ULQ4eBZ2muEcBAmrOAoQa_4HlvEqvgYhTzse&pcurl=https://pilotplans.com/stays/crowne-plaza-paris-lp27e34?checkInDate%3D2027-01-01%26checkOutDate%3D2027-01-04%26rooms%3D2-%26currency%3DEUR%26ratePlanId%3D1-g2b-3-1460332109-1b9c-4fe-496-1foq-da8a652942%26ua%3Dg%26roomId%3D1460332109%26utm_source%3Dgoogle_travel_free%26v%3Dfalse%26utm_campaign%3D%26search_type%3Dlocaluniversal%26google_ads_click_source%3D%26google_ad_click%3Dfalse%26sessionId%3Dmx5c2i868918571f8e%26rateRuleId%3D%26lp%3Dhotel%26date_type%3Ddefault&s=ALZo0YLRH9WMTNJ7Scga3OEzc4AX&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Luxury Escapes",
+        "price": 230.76042,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyiZ7Zz6QDP5QFLAr3qoClc8YG9H6It0JuOwrvSygrT9p2tpOecnbsPItBdRQwPkIiheDqhPtLd3KJm9uxN3yP9Ul3xkt-Vw4oDzrcPaBQrw7RLq9153KcWgCEx1TnFB_3V2VZIE_0l9CdfCcHMuXv8QjGoAwApwATdEJE-zEdJLLLSKKjshZQy6GEdRxW15bfAi&pcurl=https://luxuryescapes.com/de/metasearch/f0d175e8-cda2-4ff7-94f9-3224dcdfe82c?utm_bp%3D3%26source%3Dmetasearch%26checkIn%3D2027-01-01%26checkOut%3D2027-01-04%26propertyName%3DCrowne%2520Plaza%2520Paris%2520Republique%2520by%2520IHG%26propertyId%3Dbedbank%253Af0d175e8-cda2-4ff7-94f9-3224dcdfe82c%26roomTypeId%3D5b2df810-ff6d-4ea3-bb30-e4725075f4e4%26roomRateId%3Dbf0_dn0_int1_park0_ref0_S1_pkg%26adults%3D2%26children%3Dnone%26sourceTax%3D109.03%26sourceTotal%3D692.28%26sourceFees%3D60.59%26utm_source%3Dgoogle%26utm_medium%3Dorganic%26utm_content%3Dgha-lpp%26currency%3DEUR%26priceTotal%3D692.28%26ruleId%3Db~EUR~S1~M9-10~B~P~DUNK~D~A~DE%26userCountry%3DDE%26accountType%3Dlpp%26gpid%3DChYKeQEObgATzhIAAAAAAAAAAAAAYB11aite4_Y.4%26userChoseDates%3Dfalse%26adsClickSource%3D&s=ALZo0YJ0P0yEW4Gat3aQZZ_TUbAo&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Priceline",
+        "price": 230.75,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEygHZIO2kN0K8AaJfTvx5264cHJQxMajMj57AjKspZdQpa1aCZw5buPSXSymCh0gevQzuxWJ_qQrzjaj_BTNc2jd4l-bWyDxJGuwlmQKDuyRNY9iZj4aylgldr8Z9KTwvVa1y3YNUrMCXNu6-oOCmzJvW0Y5pw0W_4YzbC8qYBYAQp1_YEvUK0DAmJz0TocJJnQ&pcurl=https://www.priceline.com/r/?channel%3Dmeta%26product%3Dhotel%26theme%3Dghalistings%26refid%3DPLGOOGLEMSS%26refclickid%3DDE_HP%257C291003_localuniversal_3%257C20270101%257Cdesktop%257Cdefaultdate%7Cpublic%7C%7C%7C30%257C2%257C0%7C0%7CEN%26hotelid%3D291003%26checkin%3D20270101%26checkout%3D20270104%26rooms%3D1%26currency%3DEUR%26cur%3DEUR%26POSCountryCode%3DDE%26taxDisplayMode%3DBP%26cityID%3D3000035827%26adults%3D2%26land%3DL%26metaid%3DAH0kqDbkuZXxI68D9aIA9cbcBjsCDBy5wPRgrleMRZz96m7Vmbxib9WUr-olF5nGZQL_XixMO92f74uK487ynW1RHz6tQ7OYTVGGWimOXcdkwnUOdbpUMhHbU09TlXXn6FBG3NayvzUwA5TGCkhg6Tpk4Nzx14T_hzFpZrSpv_MaHUasDwoYBOQ7rOTK-44CUTQkxbe6SMOvvPAkocUHqgFWYRSPuwHQ7TUV76JN_Z7cDWKSWMH_oMiU6c6JAlzopUnMYdQau29ICUcDGhUKARpCkrQPPxoktHg5VIg9snhQP8Assd7ZQSijYy675ofXbKk8LoGNRW8TGDFi2eD8IoPtYF2u77LShtCfDFNEExht9IdcPTLvhusGPnuIUDh6T1D4XENZ3jsLJDE2vZXK1SPFEyP193LNwdjrO39-FZG58GlO3U9JuLajpC1Q_7K4%26dblcnt%3Dtrue%26user_num_adults%3D2%26hc%3D1%26pdtax%3D109.00%26pdf%3D0.00%26pdt%3D692.25%26locale%3Den-us%26ad-src%3D%26numChild%3D0&s=ALZo0YKQyzZ19OZ6FE3Jw2vulyAR&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Bluepillow.de",
+        "price": 231.10535,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyjGTTR3hrF4K98F2rnQWWDcF6HR2heNvIhGxC7I_1OYo6Z82rt00XoSb5ZEQtWhV7a8tDB3qdbIYEmoF8i4iKOSLyWiYQ188RlWf0hxKcvydy8eVliifsm-TdVTMA70uI6_LGuG-mIMWvTeS8eFdKudbp4iL0WWskfLpygEJXcGZmpRtdyjOxeqsw&pcurl=https://www.bluepillow.de/search/5943972e7c00cb0e643c08c1?begin%3D2027-01-01%26end%3D2027-01-04%26block_id%3D-b,qke3HRbfZtZ9eZGQPLKt4x7p-AqyE6jhlFn4S5oSbQ8i2zM7kJppAtrcZpF1RV7jBMHdxABHqwdaa1k2yopYuA,-bkng-Hotel%26fees%3D50.78%26tax%3D109.18%26total%3D693.32%26adults%3D2%26childs%3D0%26infants%3D0%26childrens%3D0%26country%3DDE%26currency%3DEUR%26language%3Den%26source%3Dlocaluniversal%26utm_campaign%3Dhotel%26prid%3Dforeign&s=ALZo0YLHR8gKlDWu-hTRUGY228De&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Opodo",
+        "price": 230.76042,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyjZCATFW9y30ZSpgXAKDVt1VJ3UupDRsD-EKNTxe8EHp9t9QC8V3BVfUdMzfaGU7lVOUIBJi6zjp3kToPXYmTHiimO0lyq4-0dUnivGk4rAG93_kYTOaCw2ASGA4OPTLeCPqIf1XLyjCHoqkLt34jrbA31I3aJ8H_rnTRESo1cFZBibIGQY&pcurl=https://accommodation.opodo.de/Hotel-Search?selected%3D17013%26startDate%3D2027-01-01%26endDate%3D2027-01-04%26adults%3D2%26children%3D%26mpf%3D692.28%26cur%3DEUR%26mpj%3D109.03%26MDPCID%3DOpodo-DE.DPS.Opodo.MetaSearch-GHA.HOTEL%26mpl%3DEUR%26numberOfRooms%3D1%26locale%3Dde_DE%26rffrid%3Dh4p.hcom.DE.ghaodigeo.000.000.kwrd%3D%26pos%3DOPODO_DE%26rateplanid%3D398807711%26mctc%3D10%26utm_medium%3Dmetasearch%26utm_campaign%3D163380%26utm_term%3Dhotel%26utm_source%3DFREEBOOKING&s=ALZo0YJS-lHJzJYHgDggctzFvwVB&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Closest Hotel",
+        "price": 231.23003,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhjk7dTQN0k2lNW-DVl9SfTg5hF-J0VMaSC-_Ai1M8ldCCR0WudWEjvrksyWQFAzPqOpQ05_wnsvmJb4bekmf6RcwYdRTxrb0zXFTX9arbEw9upKrwMPSXma3jky1AbcfqYG5WXq-oiUBD58jZRvvmpX959KiKA3LYzMv4l2RHaOd9bijqIkYsMbn6PXYeKNo3ZQgD-R_Iu4T0qmeVe&pcurl=https://closesthotel.com/googleRedirMainSearch.php?checkInYear%3D2027%26checkInMonth%3D01%26checkInDay%3D01%26checkOutYear%3D2027%26checkOutMonth%3D01%26checkOutDay%3D04%26numberOfNights%3D3%26numberOfAdults%3D2%26numberOfChildren%3D0%26numberOfGuests%3D2%26hotelID%3D17013%26roomID%3D231873%26currency%3DEUR%26deviceType%3Ddesktop&s=ALZo0YIt39hvAbwfRdD1GxG79XDG&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Amimir.com",
+        "price": 230.5625,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyiNmjGEGOfnVvbN_XabA-fKWFAgC4FaArUMCBTC-Clf5cTPv3nal-71ryA49sZSvhcVoVBtVLEMcPyCT6XBQoKws0PqnzS43rCFUqduNBZJ2vcngKSjFU5bMy2QQty8jvPiw7NCVteRq9r5864rTgAF0vWo8MdToSfnYFDUPes1E84i2P2G3sgkJQrD9fNJgdVQBWg&pcurl=https://www.amimir.com/en/book/?start%3D01%252F01%252F2027%26end%3D04%252F01%252F2027%26hotelId%3D43615%26highlightHotel%3Dtrue%26hab1%3D2%26ehab1%3D%26metasearch%26utm_content%3D43615%26checkV%3Dfalse%26totalPrice%3D691.69%26userCountry%3DDE%26utm_source%3DgoogleMetasearch%26utm_medium%3Dorganic%26currency%3DEUR&s=ALZo0YKfr0I76niyunkGKuoNN-9L&ap=1",
         "cancellation_policy": null
       },
       {
         "source": "HomeToGo",
-        "price": 319.1542,
+        "price": 231.09576,
         "currency": "EUR",
-        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyhER8ELgMzts5Uz_oYR34xLPi6FLM4xPweKUovo7m_FpwGnoQ2ZaAYCy049Q8DbX1UTFVyYKoiLqEapaS62R0Cwyq8k21OCtZ_7fppcuadBl0OdU4ZhI4VUoRY8d7Jn4CyEwVVFe6Y2SX-p2geudbPU3CzrE6FpG-MusS5QeTVjYKT5mFr4IaA&pcurl=https://www.hometogo.com/search/54521dfcbb4bc?arrival%3D2026-12-31%26duration%3D3%26id%3Dza1c81ac6fec88ea9%2540f%2540s%26adults%3D2%26tpp%3Drcsckhfq.6b0efc79%26adword%3Dghf/us/za1c81ac6fec88ea9/ct%3Dhs/n-a/n-a/54521dfcbb4bc%26utm_source%3Dghf%26hl%3Den_GR%26ghf_acc%3Dhtg_ghf%26c%3DEUR%26gValidation%3Dfalse%26gSite%3Dlocaluniversal&s=ALZo0YJ5Mksgj1odnHD12AjmmNwh&ap=1",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyiIHgcE1eOEfUz9hhAxjnxqYjxmrG9F7GxklqtY-UKGANI7P3tLMOJnL3PUmyauW9uvpqW8_T9tnqzp6VhuEsjWlsL1KDmoPk45rGG8sBLE4s-XKRTdghncqi_LwTWk4Yr-fEJfzq2UkT0WShHY1xvBGIpJbsnUm4dhQhXi75jw6LbfJFJ5lsA&pcurl=https://www.hometogo.com/search/54521dfcbb4bc?arrival%3D2027-01-01%26duration%3D3%26id%3Dza1c81ac6fec88ea9%2540f%2540s%26adults%3D2%26tpp%3Dblxcmhfq.6b0eac35%26adword%3Dghf/us/za1c81ac6fec88ea9/ct%3Dhs/n-a/n-a/54521dfcbb4bc%26utm_source%3Dghf%26hl%3Den_DE%26ghf_acc%3Dhtg_ghf%26c%3DEUR%26gValidation%3Dfalse%26gSite%3Dlocaluniversal&s=ALZo0YKIylLPrHDBeZ6era1TYbDp&ap=1",
         "cancellation_policy": null
       },
       {
         "source": "Travelmyth.com",
-        "price": 318.7604,
+        "price": 230.76042,
         "currency": "EUR",
-        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEygJgLIptJCBKP1it5ub9kJz9m_w37ZCVHK-B6K6FfKeObwhBqFJjDH1zsJ2tyfYhJmfnnv8z2SyKuo1yQ7WNPd7XGcOBpieApYcxWzMO2j_YOteGw7I8cROSpDBS313Ofw2QKGvZnCfeiC7gGQhd9x53cJotU1IRdkUvw2SkrwA-9C2wG9u2ZEvWw&pcurl=https://www.travelmyth.com/entertravelmyth?source%3DGoogle%26h%3D190603%26checkin_day%3D31%26checkin_month%3D12%26checkin_year%3D2026%26checkout_day%3D03%26checkout_month%3D01%26checkout_year%3D2027%26lengthOfStay%3D3%26checkin_day_of_week%3DThursday%26bookingWindow%3D30%26adults%3D2%26children%3D0%26packageId%3Dbb25d22976a128d1f3d6a03a52087446%26device%3Ddesktop%26gsite%3Dlocaluniversal%26prTax%3D0.00%26prTotal%3D956.28%26ratePlanId%3DaCX4zc4Lvs0%26rateRuleId%3Dtaxesincl%26userCountry%3DGR%26userLang%3Den%26cId%3D%26currency%3DEUR%26dateType%3Ddefault%26aId%3D80%26aLabel%3D8010&s=ALZo0YLLo1xUN_LA9SZpqoi36NwP&ap=1",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyilZ1MjsqMiILRrX68fo2dykV23B6IVYx362j0WcBPW9O5NBjM-LlAlqDnEbMdfwF6-dLruSGRU3iZSI9nJz484SyTxi5sH-_EL7ekeFsUubsqNCpWdz-C7BkIBrK0pHbhCU4K2_hTzrDqRKFZTI1QHGxus3pf1NtiT-Todf3ji4KSHypp-fhJ2WQ&pcurl=https://www.travelmyth.com/entertravelmyth?source%3DGoogle%26h%3D190603%26checkin_day%3D01%26checkin_month%3D01%26checkin_year%3D2027%26checkout_day%3D04%26checkout_month%3D01%26checkout_year%3D2027%26lengthOfStay%3D3%26checkin_day_of_week%3DFriday%26bookingWindow%3D30%26adults%3D2%26children%3D0%26packageId%3Dbb25d22976a128d1f3d6a03a52087446%26device%3Ddesktop%26gsite%3Dlocaluniversal%26prTax%3D0.00%26prTotal%3D692.28%26ratePlanId%3D3vIfGK0MdqE%26rateRuleId%3Dtaxesincl%26userCountry%3DDE%26userLang%3Den%26cId%3D%26currency%3DEUR%26dateType%3Ddefault%26aId%3D80%26aLabel%3D8010&s=ALZo0YKQsupPTEfoU2d0eNUrveLr&ap=1",
+        "cancellation_policy": null
+      },
+      {
+        "source": "Hotel prive",
+        "price": 259.55954,
+        "currency": "EUR",
+        "link": "https://www.google.com/travel/lodging/clk?pc=AJ0xEyghi_e8bQ3LKvy0WfJ0qo_W18aT0uwbQbVFoFLLMDxMCdrvl26Ks6H1DzwbvEbJdFfkgW_JSnXiEfskzdAlDJMsOtCsMKevLyQmmku2Wy1pq0PE4KmNei_Ou2mSpsTR5oxvU2OcfDCNPIrCHpWrrziVDnTXqUUK_UsraEf8s3tzwMj0tegU8FHsqAY1yJVruWkQ4H8YnvU&pcurl=https://hotelprive.net/google-hotels?hotelID%3Dlp27e34%26checkinDay%3D01%26checkinMonth%3D01%26checkinYear%3D2027%26nights%3D3%26adults%3D2%26children%3D0%26sessionId%3Dgoogle-4a3b78232aaaa18781fc693e6621e327%26ratePlanId%3D3347013-RO-NRFN%26roomId%3D3347013%26currency%3DEUR%26language%3Den&s=ALZo0YJ4wBuVAxoNB5WcDPA5xgnU&ap=1",
         "cancellation_policy": null
       }
     ],
@@ -326,7 +389,7 @@
       "Shower in some rooms"
     ],
     "images": [
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLc6DX6bkLW3fTAxefC0kZXhX8TxizE0eta9oS1djeu10-GbREcfSftlIS5HEHYPhxdo6IyzXO2Mu_VA99uDWu_DX3vy3shSyVBLF97mon8irmwoqi7eiaUBd6TRFoQhZO2uff5e1g=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLcdZ_g-PfpWhl2LoCB7AQ6wTI2ChA0hqF_dkgoHvYrGdelRPJNRba3jXLq12EtahI-sfrXd6dFg_GNI54CmbRYskGPoTwBro9oyw_Hp3jS1Gx-s8N3o1K8p2JnF29UNnBpFhQz8FA=s287-w287-h192-n-k-no-v1",
       "https://lh3.googleusercontent.com/grass-cs/AABkmLdM0slkNV-R_eavtLBAeGDSu2bcdajX4tWW4pmcaB6-S7q19-p7pzqIi5HepL9L1wcIS24T51uv6BUWtJ-TFshhEIbM-pLcRKJOyptL8oUqfHV7X-wlGv_baBO6smtyxKdP9P1b=s287-w287-h192-n-k-no-v1",
       "https://lh3.googleusercontent.com/grass-cs/AABkmLfNhoPOPgxMuRwHzM6eOvIvkt-qUDC3ueGDC3qiZLrGJyt4GiN6SkWSt6AGG8EJj-Y1du7NxrGrD_X0G-PgrAPiAXaRt7ACA-nJk9GWn_Z_zgWRh99ww5Tql4a6xdzJoUJ8-WrBXoxLbwNU=s287-w287-h192-n-k-no-v1",
       "https://lh3.googleusercontent.com/grass-cs/AABkmLeFycEkp_AXu5DtERfHVUFO4brqjRWcj-ERv3EdMqW5lesQUN5pABoty3wKz8VGAZLn4ZBgEinihi10Yw1seJk7HXbfABSve2Jb5mopZ7tD8y0SQSXce3_tfwHPTBVzWvgkQU-SFR3BWa8=s287-w287-h192-n-k-no-v1",
@@ -337,6 +400,12 @@
       "https://lh3.googleusercontent.com/grass-cs/AABkmLcW9jsahZThmC7rdXBXyQs4jrRsaCp_cMOMdlLHKrloPb3gdaOSNbGhPzaqESPZ6WB4zO-T3oBlkTMD7p4NgA2bv6b2yPJbz0cm53s0mQIsqZDgbAVlqr74Xc3UeoRGEkZYZ_4AqV8020fj=s287-w287-h192-n-k-no-v1"
     ],
     "property_token": "ChgI5sC219yo3969ARoLL2cvMXY4aF9yYmoQAQ",
-    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLc6DX6bkLW3fTAxefC0kZXhX8TxizE0eta9oS1djeu10-GbREcfSftlIS5HEHYPhxdo6IyzXO2Mu_VA99uDWu_DX3vy3shSyVBLF97mon8irmwoqi7eiaUBd6TRFoQhZO2uff5e1g=s150-w92-h150-n-k-no"
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdZ_g-PfpWhl2LoCB7AQ6wTI2ChA0hqF_dkgoHvYrGdelRPJNRba3jXLq12EtahI-sfrXd6dFg_GNI54CmbRYskGPoTwBro9oyw_Hp3jS1Gx-s8N3o1K8p2JnF29UNnBpFhQz8FA=s150-w92-h150-n-k-no",
+    "suggested_stay": {
+      "check_in": "2027-01-01",
+      "check_out": "2027-01-05",
+      "nights": 4,
+      "avg_nightly_rate": "€184"
+    }
   }
 }
